@@ -1,0 +1,40 @@
+# Splash List
+
+Just a place to collate splash ideas
+
+pona nasa a!  
+musi Majanka!  
+tan ma Nusilan  
+jan sama o sewi!  
+olin tawa tonsi <3  
+aaaaaaaaaa!  
+pipi ala ;)  
+kama pona!  
+sike suwi li ike tawa waso  
+tawa pona! sina pana e kala pona  
+/pana @a olin 64  
+pan suwi li powe.  
+ma li supa  
+weni, wisi, wiki  
+kule mute O,o  
+mani sina anu moli sina  
+o kokosila ala  
+kijetesantakalu.  
+o lanpan e pu!  
+o tawa ala. ona li lukin e sina  
+ni li nimi majuna kin  
+monsutatesu li monsuta e mi  
+tenpo li moli. o musi pona :)  
+sina li jan Samu?  
+pona tonsi lon tenpo ni!  
+wile tonsi li wile ali  
+sina wuwojiti? apeja!  
+ĭupekasi*  
+♫ to we mi pa so la si to ♫  
+monsuta pan li lukin lon sina  
+ilo moku li lon ala  
+oko walo lon pimeja...  
+pali tan jan Masewin  
+loje mi li loje sina ala  
+ona li pona, ona li pu, ona li kijetesantakalu  
+♪ toki pona liii toki pooona ♪  
