@@ -15,7 +15,8 @@ tawa pona! sina pana e kala pona
 /pana @a olin 64  
 pan suwi li powe.  
 ma li supa  
-weni, wisi, wiki  
+weni, wisi, wiki 
+leko mute kin  
 kule mute O,o  
 mani sina anu moli sina  
 o kokosila ala  
@@ -38,3 +39,6 @@ pali tan jan Masewin
 loje mi li loje sina ala  
 ona li pona, ona li pu, ona li kijetesantakalu  
 ♪ toki pona liii toki pooona ♪  
+ma lon li lili lon poka ni
+supakalawejalisijepijalatooosi
+§1C§2o§3l§4o§5r§6m§7a§8t§9i§ac
