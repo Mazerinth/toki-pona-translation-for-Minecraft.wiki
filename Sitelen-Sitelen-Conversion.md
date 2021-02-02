@@ -1,6 +1,6 @@
 # Sitelen Sitelen Conversion
 
-***
+Planning space. All gonna be done with cmd+h since I'm no coder.
 
 1. outline non-toki-pona text with back quotes.
 2. outline toki pona function words with back quotes. Locate with spaces.
