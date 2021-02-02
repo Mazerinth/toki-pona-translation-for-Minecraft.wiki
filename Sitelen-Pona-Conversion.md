@@ -1,4 +1,4 @@
-# Sitelen Sitelen Conversion
+# Sitelen Pona Conversion using Linja Pona Font
 
 Planning space. All gonna be done with cmd+h since I'm no coder.
 
