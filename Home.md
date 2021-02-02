@@ -1,5 +1,9 @@
 Welcome to the wiki for this toki pona translation project! Here's where information goes which is useful to the translation project but not to the user. Check out the [Style Guide](https://github.com/Mazerinth/Minecraft-Toki-Pona-Translation/wiki/Style-Guide) and here's an introduction to the project:
 
+### Project History
+
+Hello, I'm jan Masewin, also known as Bluebee. I started this translation as a hobby project after finding no-one had completed a usable translation before. Why am I on Github instead of Phrase or Crowdin? It might not exactly translation management software but Github does excellent project management, provides reliable file-sharing and happens to be free. Translations which come included in Minecraft are hosted in the game's public Crowdin project but it isn't easy to add a new language and we might be waiting on the project managers for a long time, especially for such a niche translation. But hey, the game has Klingon and Shakespearean English after all.
+
 ### Why bring toki pona and Minecraft together?
 
 Toki Pona is a relatively popular conlang ('constructed language') made by the linguist Sonja Lang. It is extremely minimalist, having a very simple grammar and a lexicon of only 123 words plus a handful of unofficial ones. This makes it very easy to learn but a puzzle to use since frozen compounds are highly discouraged.
