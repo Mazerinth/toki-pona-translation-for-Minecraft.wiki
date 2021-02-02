@@ -33,4 +33,4 @@ Finally, overly technical language is left untranslated, including:
 
 Misc:
 - numbers are represented with arabic numerals, never with wan, tu, luka etc
-- punctuation includes . , : ' ! ? and is followed by spaces in sitelen sitelen
+- punctuation includes . , : ' ! ? and is followed by spaces in sitelen pona
