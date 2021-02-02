@@ -1,4 +1,4 @@
-# Translation Style Guide - jan Pipi Laso
+# Translation Style Guide - jan Masewin
 
 I've been using the 120 official words, plus:
 - pre-pu monsuta, kipisi, leko, pake and powe
