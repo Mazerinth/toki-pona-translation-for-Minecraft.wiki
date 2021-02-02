@@ -1,0 +1,1 @@
+Welcome to the wiki for this toki pona translation project! Here's where information goes which is useful to the translation project but not to the user. Check out the style guide, our only page for now, and here's an introduction to the project:
