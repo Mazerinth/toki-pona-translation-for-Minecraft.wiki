@@ -1,4 +1,4 @@
-# List of Loan Words
+# Loan Word List
 
 Keeping track of loan words here to make sitelen sitelen conversion easier and to chip away at unnecessary loan words.
 
