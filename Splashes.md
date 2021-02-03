@@ -39,6 +39,6 @@ pali tan jan Masewin
 loje mi li loje sina ala  
 ona li pona, ona li pu, ona li kijetesantakalu  
 ♪ toki pona liii toki pooona ♪  
-ma lon li lili lon poka ni
-supakalawejalisijepijalatooosi
-§1C§2o§3l§4o§5r§6m§7a§8t§9i§ac
+ma lon li lili lon poka ni  
+supakalawejalisijepijalatooosi  
+§1C§2o§3l§4o§5r§6m§7a§8t§9i§ac  
