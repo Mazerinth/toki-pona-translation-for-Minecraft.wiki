@@ -15,7 +15,7 @@ tawa pona! sina pana e kala pona
 /pana @a olin 64  
 pan suwi li powe.  
 ma li supa  
-weni, wisi, wiki 
+weni, wisi, wiki  
 lon monsi sina!   
 leko mute kin  
 kule mute O,o  
