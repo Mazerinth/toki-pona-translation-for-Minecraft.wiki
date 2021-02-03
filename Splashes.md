@@ -43,4 +43,5 @@ ona li pona, ona li pu, ona li kijetesantakalu
 ma lon li lili lon poka ni  
 supakalawejalisijepijalatooosi  
 §1C§2o§3l§4o§5r§6m§7a§8t§9i§ac  
-kala li kalama la ma kala li kama  
+kala li kalama la ma li kama  
+pini li kama  
