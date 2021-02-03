@@ -45,4 +45,4 @@ supakalawejalisijepijalatooosi
 §1C§2o§3l§4o§5r§6m§7a§8t§9i§ac  
 kala li kalama la ma li kama  
 pini li kama  
-kan noka pikelen tan Lina Wen
+noka pikelen tan Lina Wen
