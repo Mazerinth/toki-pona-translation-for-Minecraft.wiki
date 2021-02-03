@@ -47,4 +47,3 @@ kala li kalama la ma li kama
 pini li kama  
 jo e noka pikelen tan jan Lina Wen!  
 sina lukin e ni tan seme? o musi!   
-soko nasa li ike tawa monsuta Okolin
