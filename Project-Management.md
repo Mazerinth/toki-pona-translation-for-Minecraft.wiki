@@ -1,0 +1,3 @@
+# Project Management Plan
+### the thought process of a GitHub noob
+The splashes and end files will tagged independently (e.g. splashes_v1) since there are no compatibility issues, with no special tagging of developmental versions. The realms file and the main lang file will be named according to their Minecraft major release (e.g. 1.16 or 1.16 realms) and always tagged as alpha (e.g. v2.6-alpha). Releases come in the form of compressed, assembled resource packs that don't have the alpha tag.
