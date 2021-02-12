@@ -18,13 +18,13 @@ Currently it's down to about a dozen regularly-used loans and about the same num
 
 - Enta and Neta are anagrams, reflecting the duality of the End above and the Nether below.
 
-- The shortening from ma seli/anpa and ma sewi/pini makes them less clumsy as modifiers. Nether and End come up more so than in English and help replace other loanwords like piglin or chorus, and this makes them more distinct. Also, the constant problem of name length—any time it's possible to tone down blocks like leko noka pi leko lili pakala pi ma seli, it’s worth consideration.
+- The shortening from ma seli/anpa and ma sewi/pini makes them less clumsy as modifiers. Nether and End come up more so than in English and help replace other loanwords like piglin or chorus, and this makes them more distinct. Also, the constant problem of name length—any time it's possible to tone down blocks like *leko noka pi leko lili pakala pi ma seli,* it’s worth consideration.
 
 - At time of writing, ‘Neta’ showed up 120 times and ‘Enta’ showed up 130 times. Plenty nimi pu are used far less, with unpa, pan, meli, namako, olin, mije, and kin showing up under 10 times in the translation. They really are more important than some nimi pu here.
 
 ### nimi kiwen kasi
 
-- Wood is common translated as *kiwen kasi,* which is fine until you run into blocks like spruce stairs and end up with bulky names like *leko noka pi kiwen kasi lete.*
+- Wood is common translated as *kiwen kasi,* which is fine until you run into blocks like spruce stairs and end up with slightly bulky names like *leko noka pi kiwen kasi lete.*
 - There's also the problem of distinguishing crimson, jungle and acacia wood, which are all reddish. seli, lete and loje are good single-word options but aren't easily distinguished.
 
 Much less sure about this than the End and Nether, though.
