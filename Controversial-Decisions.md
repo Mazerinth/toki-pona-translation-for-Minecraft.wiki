@@ -25,6 +25,6 @@ Currently it's down to about a dozen regularly-used loans and about the same num
 ### nimi kiwen kasi
 
 - Wood is common translated as *kiwen kasi,* which is fine until you run into blocks like spruce stairs and end up with slightly bulky names like *leko noka pi kiwen kasi lete.*
-- There's also the problem of distinguishing crimson, jungle and acacia wood, which are all reddish. seli, lete and loje are good single-word options but aren't easily distinguished.
+- There's also the problem of distinguishing crimson, jungle and acacia wood, which are all reddish. seli, telo and loje are good single-word options but aren't easily distinguished.
 
 Much less sure about this than the End and Nether, though.
