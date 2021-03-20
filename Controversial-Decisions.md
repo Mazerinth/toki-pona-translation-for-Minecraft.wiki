@@ -8,6 +8,8 @@ pu la one of the meanings of *mani* is "large domesticated animal," the connecti
 
 There's also an important split in MC between building blocks and rarer *kiwen* which are primarily crafting items, which would be much less confusing with a split in word choice. e.g. *kiwen walo* is a standard way to translate iron but which could also be interpreted as quartz, bone blocks, white concrete or diorite. There are of course individual patches for each of the materials but I think *mani* is the cleanest, clearest way to translate metals and minerals in a game with such a diversity of *kiwen,* while also modernizing a largely underutilized word.
 
+As of v2.6, only diamond, netherite and gold are called mani, with quartz, lapis and emeralds being downgraded to kiwen.
+
 ## nimi suli
 
 Currently it's down to about a dozen regularly-used loans and about the same number of one-offs, besides untranslated technical terms. The goal is always to avoid loanwords, especially when it only benefits English speakers, but there are a number which I think are essential.
@@ -24,7 +26,4 @@ Currently it's down to about a dozen regularly-used loans and about the same num
 
 ### nimi kiwen kasi
 
-- Wood is common translated as *kiwen kasi,* which is fine until you run into blocks like spruce stairs and end up with slightly bulky names like *leko noka pi kiwen kasi lete.*
-- There's also the problem of distinguishing crimson, jungle and acacia wood, which are all reddish. seli, telo and loje are good single-word options but aren't easily distinguished.
-
-Much less sure about this than the End and Nether, though.
+As of v2.6, the names of tree related blocks are now split between referring to the plant and referring to the colour of the wood, depending on which is more efficient or accurate.
